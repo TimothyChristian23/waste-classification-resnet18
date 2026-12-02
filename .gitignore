@@ -1,0 +1,7 @@
+# Dataset and model files are not stored in the repo
+*.zip
+waste_data/
+*.pth
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store

@@ -1,0 +1,10 @@
+# Core (Colab already has all of these preinstalled)
+torch>=2.0
+torchvision>=0.15
+numpy
+scikit-learn
+matplotlib
+pillow
+
+# Optional: only for the web demo cell at the end of the notebook
+gradio
