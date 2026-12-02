@@ -93,10 +93,10 @@ Baseline run (`USE_AUGMENTATION = False`, `USE_CLASS_WEIGHTS = False`, 5 epochs 
 - `trash` recall is 0.80, but with only 20 test images each missed image moves it by 5 percentage points, so that number is noisy.
 - Training accuracy reaches about 99.8% while validation accuracy is about 90.8%, so the fine-tuned model is overfitting somewhat. Augmentation is the natural next experiment.
 
-![Training curves](results/training_curves.png)
-![Confusion matrix](results/confusion_matrix.png)
+![Training curves](results/results/training_curves.png)
+![Confusion matrix](results/results/confusion_matrix.png)
 
-Examples of misclassified test images: `results/misclassified_examples.png`.
+Examples of misclassified test images: `results/results/misclassified_examples.png`.
 
 The augmentation and class-weighting experiments (`USE_AUGMENTATION`, `USE_CLASS_WEIGHTS` in the Settings cell) are supported by the notebook but are **not yet run**, so no results are reported for them.
 
